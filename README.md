@@ -4,7 +4,7 @@ Supporting data for *Early Pb/Bi ingress at Fe–Ni interfaces: temperature sens
 
 ## Download
 
-Download `FeNi-LBE-data_for_GitHub.zip` from [Data release v1.0.0](https://github.com/Jeremy1189/FeNi-LBE-data/releases/tag/v1.0.0). Extract the archive and open its `FeNi-LBE-data` directory. The figure paths below are relative to that directory.
+Download the ZIP assets from [Data release v1.0.0](https://github.com/Jeremy1189/FeNi-LBE-data/releases/tag/v1.0.0). The release contains two figure-data archives, one index and scripts archive, and 13 trajectory archives. Extract them into the **same parent directory**, allowing their `FeNi-LBE-data` folders to merge. The paths below are relative to the merged directory.
 
 | Archive path | Contents |
 | --- | --- |
